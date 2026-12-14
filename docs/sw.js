@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mvsl-shell-2a4093bd11';
+const CACHE_NAME = 'mvsl-shell-d7e7261cd2';
 const SHELL_FILES = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
